@@ -1,0 +1,132 @@
+\relax 
+\citation{petrella2007,motioncontroltips}
+\citation{mtmethod2017,mtmethod_springer}
+\citation{krattenmacher1989}
+\citation{rizzoni1989,klenk1993,misfire2011}
+\citation{motorcontrolpatent,mtmethod2017}
+\citation{petrella2007,encoderspeedmeasurement}
+\@writefile{toc}{\contentsline {section}{\numberline {I}Introduction}{1}{}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {1}{\ignorespaces Mechanical ignition distributor architecture showing contact points, rotor, and vacuum advance mechanism.}}{1}{}\protected@file@percent }
+\newlabel{fig:distributor}{{1}{1}{}{figure.1}{}}
+\citation{rizzoni1989,klenk1993,misfire2011}
+\citation{krattenmacher1989}
+\citation{nissan1992}
+\citation{khurmi_tom,lomakin2018}
+\citation{motorcontrolpatent,mtmethod2017}
+\citation{petrella2007}
+\citation{mtmethod_springer}
+\citation{mtmethod2017}
+\citation{krattenmacher1989}
+\citation{nissan1992}
+\citation{signalcond1990,twocycletach1988}
+\citation{arduinoforum2023}
+\citation{rizzoni1989}
+\citation{klenk1993}
+\citation{misfire2011}
+\@writefile{toc}{\contentsline {section}{\numberline {II}Related Work}{2}{}\protected@file@percent }
+\newlabel{sec:related}{{II}{2}{}{section.2}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {II-A}}Frequency, Period, and M/T Speed Estimation}{2}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {II-B}}Automotive and Aviation Tachometry}{2}{}\protected@file@percent }
+\citation{khurmi_tom}
+\citation{lomakin2018}
+\citation{signalcond1990}
+\citation{lm2596datasheet}
+\citation{pc817datasheet}
+\citation{lm2596datasheet}
+\citation{lm2596datasheet}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {II-C}}Crankshaft Speed Fluctuation and Misfire Detection}{3}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {II-D}}Flywheel Speed Fluctuation Theory}{3}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {III}Methodology and System Architecture}{3}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {III-A}}Hardware Design and Signal Conditioning}{3}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {III-B}}Buck Converter Subsystem: Topology and Design Equations}{3}{}\protected@file@percent }
+\newlabel{sec:buck}{{\mbox  {III-B}}{3}{}{subsection.3.2}{}}
+\newlabel{eq:duty_cycle}{{1}{3}{}{equation.1}{}}
+\citation{lm2596datasheet}
+\citation{pc817datasheet}
+\citation{pc817datasheet}
+\@writefile{lof}{\contentsline {figure}{\numberline {2}{\ignorespaces Complete system schematic illustrating power conversion, opto-isolation, and microcontroller interfacing.}}{4}{}\protected@file@percent }
+\newlabel{fig:schematic}{{2}{4}{}{figure.2}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {3}{\ignorespaces Generic buck (step-down) converter topology: switch $Q_1$, catch diode $D_1$, output inductor $L_1$, and filter capacitor $C_1$, functionally representative of the LM2596S regulation stage in Fig.~\ref {fig:schematic}.}}{4}{}\protected@file@percent }
+\newlabel{fig:buck}{{3}{4}{}{figure.3}{}}
+\newlabel{eq:ripple_current}{{2}{4}{}{equation.2}{}}
+\newlabel{eq:ripple_voltage}{{3}{4}{}{equation.3}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {III-C}}Optocoupler Subsystem: Isolation and Signal-Transfer Analysis}{4}{}\protected@file@percent }
+\newlabel{sec:opto}{{\mbox  {III-C}}{4}{}{subsection.3.3}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {4}{\ignorespaces Generic optocoupler switching stage: an LED on the isolated input side optically drives phototransistor $Q_1$ on the output side, with $R_1$ setting LED current and $R_2$ acting as the output pull-up -- the same structure used by $R_1$/$R_2$ (input) and $R_3$ (output pull-up) in Fig.~\ref {fig:schematic}.}}{4}{}\protected@file@percent }
+\newlabel{fig:opto}{{4}{4}{}{figure.4}{}}
+\newlabel{eq:if}{{4}{4}{}{equation.4}{}}
+\citation{pc817datasheet}
+\citation{pc817datasheet}
+\citation{pc817datasheet}
+\newlabel{eq:ctr}{{5}{5}{}{equation.5}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {III-D}}Embedded Software Architecture}{5}{}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {5}{\ignorespaces System flowchart detailing the asynchronous interrupt pulse capture and synchronous foreground display loop.}}{5}{}\protected@file@percent }
+\newlabel{fig:flowchart}{{5}{5}{}{figure.5}{}}
+\citation{motioncontroltips,encoderspeedmeasurement}
+\@writefile{toc}{\contentsline {section}{\numberline {IV}Mathematical Analysis}{6}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-A}}Kinematic Derivation of the Period-Based RPM Formula}{6}{}\protected@file@percent }
+\newlabel{eq:pulses_per_rev}{{6}{6}{}{equation.6}{}}
+\newlabel{eq:rps}{{7}{6}{}{equation.7}{}}
+\newlabel{eq:rpm_basic}{{8}{6}{}{equation.8}{}}
+\newlabel{eq:rpm_general}{{9}{6}{}{equation.9}{}}
+\citation{encoderspeedmeasurement,indmonitor}
+\citation{petrella2007,mtmethod2017}
+\citation{rizzoni1989,klenk1993}
+\citation{rizzoni1989}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-B}}Comparative Quantization-Error Analysis: Frequency Counting vs. Period Counting}{7}{}\protected@file@percent }
+\newlabel{eq:npulses}{{10}{7}{}{equation.10}{}}
+\newlabel{eq:eps_m}{{11}{7}{}{equation.11}{}}
+\newlabel{eq:eps_t}{{12}{7}{}{equation.12}{}}
+\newlabel{eq:eps_t_rel}{{13}{7}{}{equation.13}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {I}{\ignorespaces Worst-Case Relative RPM Error: Frequency Counting ($T_s=250\,\text  {ms}$) vs.\ Period Counting ($\delta t = 1\,\mu s$)}}{7}{}\protected@file@percent }
+\newlabel{tab:error_compare}{{I}{7}{}{table.1}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-C}}Cycle-Synchronous Averaging as a Boxcar Filter}{7}{}\protected@file@percent }
+\newlabel{eq:tavg}{{14}{7}{}{equation.14}{}}
+\newlabel{eq:rpm_final}{{15}{7}{}{equation.15}{}}
+\newlabel{eq:boxcar}{{16}{7}{}{equation.16}{}}
+\newlabel{eq:var_reduction}{{17}{7}{}{equation.17}{}}
+\citation{khurmi_tom}
+\citation{khurmi_tom,lomakin2018}
+\citation{signalcond1990,twocycletach1988}
+\citation{arduinoforum2023}
+\citation{signalcond1990,twocycletach1988}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-D}}Flywheel Coefficient of Fluctuation and Averaging-Window Justification}{8}{}\protected@file@percent }
+\newlabel{eq:cs}{{18}{8}{}{equation.18}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {V}Empirical Results and System Validation}{8}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {V-A}}Signal Fidelity and Isolation Performance}{8}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {V-B}}Algorithmic Stability and Jitter Reduction}{8}{}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {6}{\ignorespaces Operational prototype mounted inside the vehicle cluster displaying live idle telemetry.}}{8}{}\protected@file@percent }
+\newlabel{fig:dashboard1}{{6}{8}{}{figure.6}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {7}{\ignorespaces Alternative operational view of the OLED tachometer integrated alongside factory instrument cluster elements.}}{8}{}\protected@file@percent }
+\newlabel{fig:dashboard2}{{7}{8}{}{figure.7}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {V-C}}I2C Bus Stability and Electromagnetic Interference}{8}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {V-D}}Thermal and Power Stability}{8}{}\protected@file@percent }
+\citation{petrella2007,mtmethod2017}
+\citation{khurmi_tom}
+\citation{rizzoni1989,klenk1993,misfire2011}
+\citation{signalcond1990,twocycletach1988}
+\citation{klenk1993}
+\citation{petrella2007,mtmethod2017}
+\bibcite{petrella2007}{1}
+\bibcite{mtmethod_springer}{2}
+\bibcite{mtmethod2017}{3}
+\bibcite{motioncontroltips}{4}
+\bibcite{encoderspeedmeasurement}{5}
+\bibcite{indmonitor}{6}
+\bibcite{motorcontrolpatent}{7}
+\bibcite{krattenmacher1989}{8}
+\bibcite{nissan1992}{9}
+\bibcite{signalcond1990}{10}
+\bibcite{twocycletach1988}{11}
+\bibcite{arduinoforum2023}{12}
+\bibcite{rizzoni1989}{13}
+\bibcite{klenk1993}{14}
+\bibcite{misfire2011}{15}
+\bibcite{khurmi_tom}{16}
+\bibcite{lomakin2018}{17}
+\bibcite{lm2596datasheet}{18}
+\bibcite{pc817datasheet}{19}
+\@writefile{toc}{\contentsline {section}{\numberline {VI}Discussion}{9}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {VII}Conclusion}{9}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{References}{9}{}\protected@file@percent }
+\gdef \@abspage@last{9}
